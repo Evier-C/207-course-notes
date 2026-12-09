@@ -42,7 +42,6 @@ import java.util.Locale;
  * Statements.
  */
 public class OrderSummary {
-
   /**
    * Builds a human-readable, multi-line summary of an order.
    *
